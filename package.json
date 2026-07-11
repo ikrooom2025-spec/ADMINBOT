@@ -1,0 +1,12 @@
+{
+  "name": "brx-discord-points-bot",
+  "version": "1.0.0",
+  "description": "Discord Bot to track voice points and redeem free licenses for Volt extension",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3"
+  }
+}
